@@ -1,61 +1,60 @@
-# ESP32 RS-485 / Ethernet Interface Board
+# PCB Design Projects
 
-Custom PCB integrating an **ESP32** microcontroller with **RS-485** and **Ethernet** connectivity, designed in **EasyEDA**.
+A repository for my printed circuit board (PCB) design work, including circuit schematics, board layouts, and related hardware design files.
 
 ## Overview
 
-This board combines wireless (Wi-Fi/BLE via ESP32) and wired networking/communication options on a single board, making it suitable for industrial automation, IoT gateways, or Modbus-to-Ethernet bridge applications.
+This repository brings together my PCB projects in one place. Each project folder contains its own design files and documentation, where available.
 
-## Key Components
+The work covers circuit design, component selection, schematic capture, PCB layout, and preparation of manufacturing files.
 
-| Component | Function |
-|---|---|
-| ESP32 | Main microcontroller (Wi-Fi/BLE, processing) |
-| MAX485 | RS-485 transceiver for serial communication (e.g. Modbus RTU) |
-| ENC28J60 | SPI-based Ethernet controller |
-| RJ45 Connector | Physical Ethernet port |
+## Project Files
 
-## Interface Connections
+Depending on the project, folders may include:
 
-> Fill in your actual pin mapping below:
+- **Schematics** — circuit diagrams and electrical connections
+- **PCB layouts** — component placement and trace routing
+- **Manufacturing files** — Gerber and drill files
+- **Bill of Materials (BOM)** — component lists
+- **Libraries** — custom symbols and footprints
+- **Documentation** — design notes, screenshots, and assembly details
 
-**MAX485 (RS-485):**
-- TX → GPIO ??
-- RX → GPIO ??
-- DE/RE → GPIO ??
+Refer to each project folder for the files and information available for that design.
 
-**ENC28J60 (SPI / Ethernet):**
-- MOSI → GPIO ??
-- MISO → GPIO ??
-- SCK → GPIO ??
-- CS → GPIO ??
-- INT → GPIO ??
+## Getting Started
 
-## Power Supply
+1. Clone or download this repository:
 
-- Input voltage: _fill in_
-- Onboard regulator: _fill in (e.g. AMS1117-3.3)_
+   git clone https://github.com/DHINESH7823/Pcb_deign_.git
 
-## Design Files
+2. Open the folder for the project you want to explore.
+3. Use the PCB design software compatible with its file format.
+4. Review the schematic, layout, and design notes before modifying or manufacturing the board.
 
-- `*.json` — EasyEDA source project file
-- `schematic.png` / `schematic.svg` — Schematic preview
-- `pcb-layout.png` / `pcb-layout.svg` — PCB layout preview
-- Gerber files (if included) — for fabrication
+## Design Workflow
 
-## Tools Used
+1. Define the circuit requirements.
+2. Select components and verify their datasheets.
+3. Create the schematic and check electrical connections.
+4. Assign and verify component footprints.
+5. Arrange components and route the PCB.
+6. Run electrical and design rule checks.
+7. Review the design and generate manufacturing files.
+8. Assemble and test the board, recording any required revisions.
 
-- [EasyEDA](https://easyeda.com/) — schematic capture and PCB layout
+## Feedback
 
-## Use Case
+Suggestions and corrections are welcome. Open an issue with the project name, a description of the concern, and supporting screenshots where helpful.
 
-_Describe what you built this for — e.g. "Modbus RTU to Ethernet gateway for industrial sensor monitoring."_
+## Author
+
+**Dhinesh Kumar V**  
+Embedded Systems & PCB Design
+
+- GitHub: https://github.com/DHINESH7823
+- Portfolio: https://dinesh-project-atlas.lovable.app
 
 ## License
 
-_Add a license if you want others to reuse this design (e.g. MIT, CC-BY-SA). Leave blank if all rights reserved._
+Refer to a LICENSE file, if included, for usage terms. Without an explicit license, do not assume permission to reuse or redistribute the designs.
 
-## Notes
-
-_Add any known issues, revision history, or future improvements here._# MY_PCB_DESIGN
-EasyEDA schematic and PCB layout files for INTERFACING ESP32 ,MAX 485 ,ENC28J60,and RJ45 for monitoring circuit  
