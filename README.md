@@ -42,19 +42,6 @@ Refer to each project folder for the files and information available for that de
 7. Review the design and generate manufacturing files.
 8. Assemble and test the board, recording any required revisions.
 
-## Before Manufacturing
-
-Always verify:
-
-- Component pinouts and footprint dimensions
-- Supply voltages, polarity, and current requirements
-- Trace widths, clearances, and grounding
-- Connector orientation and mechanical fit
-- Manufacturer-specific fabrication requirements
-- Gerber and drill files in a suitable viewer
-
-Design files alone do not guarantee that a board has been fabricated or tested. Check the individual project's documentation for its validation status.
-
 ## Feedback
 
 Suggestions and corrections are welcome. Open an issue with the project name, a description of the concern, and supporting screenshots where helpful.
